@@ -16,9 +16,9 @@ A1 Lane is a social media publishing and scheduling platform supporting **12 pla
 
 ## Public Repositories
 
-- [`a1lane/a1lane-mcp`](https://github.com/a1lane/a1lane-mcp) — Official MCP Registry manifest (`server.json`), tool inventory (`TOOLS.md`), Claude Code plugin, Cursor plugin manifest, and 7 installable Agent Skills.
-- [`a1lane/a1lane`](https://github.com/a1lane/a1lane) — Official [Gemini CLI extension](https://a1lane.ai/gemini-cli) for scheduling and verifying social posts.
-- [`a1lane/a1lane-docs`](https://github.com/a1lane/a1lane-docs) — Public documentation source for [docs.a1lane.ai](https://docs.a1lane.ai/).
-- [`a1lane/n8n-nodes-a1lane`](https://github.com/a1lane/n8n-nodes-a1lane) — Community [n8n node](https://docs.a1lane.ai/clients/n8n) for A1 Lane publishing workflows.
+- [`a1lane/a1lane-mcp`](https://github.com/a1lane/a1lane-mcp): Official MCP Registry manifest (`server.json`), tool inventory (`TOOLS.md`), Claude Code plugin, Cursor plugin manifest, and 7 installable Agent Skills.
+- [`a1lane/a1lane`](https://github.com/a1lane/a1lane): Official [Gemini CLI extension](https://a1lane.ai/gemini-cli) for scheduling and verifying social posts.
+- [`a1lane/a1lane-docs`](https://github.com/a1lane/a1lane-docs): Public documentation source for [docs.a1lane.ai](https://docs.a1lane.ai/).
+- [`a1lane/n8n-nodes-a1lane`](https://github.com/a1lane/n8n-nodes-a1lane): Community [n8n node](https://docs.a1lane.ai/clients/n8n) for A1 Lane publishing workflows.
 
 Your 30-day trial starts when you connect your first social account. No card required.
